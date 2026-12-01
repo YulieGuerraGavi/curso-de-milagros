@@ -14,6 +14,18 @@
     <!-- Título que aparece en la pestaña del navegador -->
     <title>Un Curso de Milagros | Taller y Formación</title>
 
+    <!-- Descripción que muestran los buscadores como Google -->
+    <meta
+      name="description"
+      content="Taller online de Un Curso de Milagros: sana tu percepción, practica el perdón y vive con mayor coherencia emocional."
+    />
+
+    <!-- Icono que aparece en la pestaña del navegador -->
+    <link
+      rel="icon"
+      href="/IMG/Emblema_dorado_del_corazón_del_mundo-removebg-preview.png"
+    />
+
     <!-- Conecta la página HTML con su hoja de estilos CSS -->
     <link rel="stylesheet" href="/CSS/styles.css" />
 
@@ -69,7 +81,7 @@
          ================================================== -->
 
     <!-- Presenta el título y la información principal del taller -->
-    <header class="seccion-hero">
+    <section class="seccion-hero">
       <!-- Contenedor que organiza el contenido del encabezado -->
       <div class="contenedor-hero">
         <!-- Título principal que identifica el taller -->
@@ -123,14 +135,15 @@
           </div>
         </div>
       </div>
-    </header>
+    </section>
 
     <!-- ==================================================
          SECCIÓN INTRODUCTORIA DEL TALLER
          ================================================== -->
 
-    <!-- Presenta una idea central relacionada con el aprendizaje -->
-    <section class="seccion-tarjetas">
+    <!-- Presenta una idea central relacionada con el aprendizaje.
+         La clase seccion-intro reduce el espacio vacío debajo del texto -->
+    <section class="seccion-tarjetas seccion-intro">
       <!-- Contenedor que limita y organiza el contenido -->
       <div class="contenedor">
         <!-- Encabezado de la sección introductoria -->
@@ -162,7 +175,7 @@
         <!-- La clase "activa" indica que esta diapositiva
              se muestra inicialmente -->
         <div class="slide activa">
-          <!-- Imagen de montañas en silencio -->
+          <!-- Imagen de montañas en silencio (se carga de inmediato) -->
           <img
             src="/IMG/Gemini_Generated_Image_d22ajnd22ajnd22a.jpg"
             alt="Montañas en silencio"
@@ -182,11 +195,13 @@
         <!-- DIAPOSITIVA 2: bosque y niebla -->
 
         <div class="slide">
-          <!-- Imagen de un bosque con niebla -->
+          <!-- Imagen de un bosque con niebla.
+               loading="lazy" la descarga solo cuando hace falta -->
           <img
             src="/IMG/Gemini_Generated_Image_vcnddivcnddivcnd (1).jpg"
             alt="Bosque y niebla"
             class="slide-imagen"
+            loading="lazy"
           />
 
           <!-- Capa de texto superpuesta a la imagen -->
@@ -207,6 +222,7 @@
             src="/IMG/Gemini_Generated_Image_vcnddivcnddivcnd (2).jpg"
             alt="Mar en calma"
             class="slide-imagen"
+            loading="lazy"
           />
 
           <!-- Capa que contiene la frase de la diapositiva -->
@@ -226,6 +242,7 @@
             src="/IMG/Gemini_Generated_Image_vcnddivcnddivcnd (3).jpg"
             alt="Luz entre los árboles"
             class="slide-imagen"
+            loading="lazy"
           />
 
           <!-- Capa de texto superpuesta a la imagen -->
@@ -246,6 +263,7 @@
             src="/IMG/Gemini_Generated_Image_vcnddivcnddivcnd.jpg"
             alt="Cielo nocturno sereno"
             class="slide-imagen"
+            loading="lazy"
           />
 
           <!-- Capa que muestra la frase sobre la imagen -->
@@ -323,24 +341,14 @@
         <div class="columna-video">
           <!-- Tarjeta que agrupa el video y su descripción -->
           <div class="video-card">
-            <!-- Contenedor que mantiene las proporciones del video -->
+            <!-- Contenedor que mantiene las proporciones del video.
+                 El video NO se reproduce solo: hay que darle al play.
+                 Renombra el archivo a curso-de-milagros.mp4 (sin espacios) -->
             <div class="video-wrapper">
-              <!-- Video incrustado desde YouTube -->
-              <iframe
-                src="https://www.youtube-nocookie.com/embed/dQw4w9WgXcQ"
-                title="Video Introductorio y Explicativo del libro"
-                frameborder="0"
-                allow="
-                  accelerometer;
-                  autoplay;
-                  clipboard-write;
-                  encrypted-media;
-                  gyroscope;
-                  picture-in-picture;
-                "
-                allowfullscreen
-              >
-              </iframe>
+              <video controls preload="metadata" playsinline>
+                <source src="VIDEO/curso de milagros.mp4" type="video/mp4" />
+                Tu navegador no admite la reproducción de video.
+              </video>
             </div>
 
             <!-- Información que aparece debajo del video -->

@@ -14,6 +14,18 @@
     <!-- Título que aparece en la pestaña del navegador -->
     <title>Servicios | Un Curso de Milagros</title>
 
+        <!-- Descripción que muestran los buscadores como Google -->
+    <meta
+      name="description"
+      content="Taller online de Un Curso de Milagros: sana tu percepción, practica el perdón y vive con mayor coherencia emocional."
+    />
+
+    <!-- Icono que aparece en la pestaña del navegador -->
+    <link
+      rel="icon"
+      href="/IMG/Emblema_dorado_del_corazón_del_mundo-removebg-preview.png"
+    />
+
     <!-- Conecta la página HTML con su hoja de estilos CSS -->
     <link rel="stylesheet" href="/CSS/styles.css" />
 
@@ -128,14 +140,16 @@
                ================================================== -->
 
           <!-- Organiza las tarjetas de los cursos mediante una cuadrícula.
-               La clase grid-cursos permite aplicar estilos específicos -->
+               La clase grid-cursos permite aplicar estilos específicos.
+               tabindex="0" permite girar la tarjeta al tocarla en el celular
+               o al navegar con el teclado -->
           <div class="grid-flip-cards grid-cursos">
             <!-- ==================================================
                  CURSO 1: INTRODUCCIÓN A UN CURSO DE MILAGROS
                  ================================================== -->
 
             <!-- Tarjeta interactiva que contiene la información del curso -->
-            <article class="flip-card">
+            <article class="flip-card" tabindex="0">
               <!-- Contenedor interno que permite realizar el efecto de giro -->
               <div class="flip-card-inner">
                 <!-- CARA FRONTAL DE LA TARJETA -->
@@ -164,9 +178,7 @@
                   </p>
 
                   <!-- Indicación visual para que el usuario descubra el reverso -->
-                  <span class="hint-voltear">
-                    Pasa el cursor para conocer más
-                  </span>
+                  <span class="hint-voltear">Descubre qué incluye ⟳</span>
                 </div>
 
                 <!-- CARA POSTERIOR DE LA TARJETA -->
@@ -203,7 +215,7 @@
                     <!-- Valor económico del curso -->
                     <li>
                       <span>Inversión</span>
-                      <strong>9 USD</strong>
+                      <strong>USD 9</strong>
                     </li>
                   </ul>
 
@@ -229,7 +241,7 @@
                  ================================================== -->
 
             <!-- Tarjeta interactiva del entrenamiento individual -->
-            <article class="flip-card">
+            <article class="flip-card" tabindex="0">
               <div class="flip-card-inner">
                 <!-- CARA FRONTAL DE LA TARJETA -->
                 <div class="flip-card-front">
@@ -251,9 +263,7 @@
                   </p>
 
                   <!-- Indicación para descubrir la información posterior -->
-                  <span class="hint-voltear">
-                    Pasa el cursor para conocer más
-                  </span>
+                  <span class="hint-voltear">Descubre qué incluye ⟳</span>
                 </div>
 
                 <!-- CARA POSTERIOR DE LA TARJETA -->
@@ -284,7 +294,7 @@
                     <!-- Valor del entrenamiento -->
                     <li>
                       <span>Inversión</span>
-                      <strong>19 USD</strong>
+                      <strong>USD 19</strong>
                     </li>
                   </ul>
 
@@ -309,7 +319,7 @@
                  ================================================== -->
 
             <!-- Tarjeta interactiva del programa de acompañamiento avanzado -->
-            <article class="flip-card">
+            <article class="flip-card" tabindex="0">
               <div class="flip-card-inner">
                 <!-- CARA FRONTAL DE LA TARJETA -->
                 <div class="flip-card-front">
@@ -331,9 +341,7 @@
                   </p>
 
                   <!-- Indicación para interactuar con la tarjeta -->
-                  <span class="hint-voltear">
-                    Pasa el cursor para conocer más
-                  </span>
+                  <span class="hint-voltear">Descubre qué incluye ⟳</span>
                 </div>
 
                 <!-- CARA POSTERIOR DE LA TARJETA -->
@@ -365,7 +373,7 @@
                     <!-- Inversión del programa -->
                     <li>
                       <span>Inversión</span>
-                      <strong>39.99 USD</strong>
+                      <strong>USD 39.99</strong>
                     </li>
                   </ul>
 
@@ -394,313 +402,320 @@
 
       <!-- Presenta los servicios adicionales ofrecidos -->
       <section class="seccion-tarjetas">
-        <!-- Encabezado de la sección de servicios -->
-        <div class="tarjetas-header">
-          <!-- Título principal de los servicios adicionales -->
-          <h2>Otros servicios de acompañamiento</h2>
+        <!-- Contenedor que limita el ancho, igual que la sección de cursos -->
+        <div class="contenedor">
+          <!-- Encabezado de la sección de servicios -->
+          <div class="tarjetas-header">
+            <!-- Título principal de los servicios adicionales -->
+            <h2>Otros servicios de acompañamiento</h2>
 
-          <!-- Descripción general de los servicios disponibles -->
-          <p>
-            También contamos con diferentes espacios de orientación y
-            acompañamiento para trabajar en tu bienestar personal y familiar.
+            <!-- Descripción general de los servicios disponibles -->
+            <p>
+              También contamos con diferentes espacios de orientación y
+              acompañamiento para trabajar en tu bienestar personal y familiar.
+            </p>
+          </div>
+
+          <!-- ==================================================
+               CONTENEDOR DE TARJETAS DE SERVICIOS
+               ================================================== -->
+
+          <!-- Organiza las tarjetas de servicios en una cuadrícula.
+               tabindex="0" permite girar la tarjeta al tocarla en el celular
+               o al navegar con el teclado -->
+          <div class="servicios-grid">
+            <!-- ==================================================
+                 SERVICIO 1: TERAPIA HOLÍSTICA
+                 ================================================== -->
+            <article class="flip-card servicio-flip-card" tabindex="0">
+              <div class="flip-card-inner">
+                <!-- CARA FRONTAL -->
+                <div class="flip-card-front servicio-front">
+                  <div
+                    class="servicio-imagen"
+                    style="
+                      --img: url(&quot;/IMG/Gemini_Generated_Image_d22ajnd22ajnd22a.jpg&quot;);
+                    "
+                    role="img"
+                    aria-label="Terapia holística"
+                  ></div>
+                  <div class="curso-etiquetas">
+                    <span class="etiqueta">Bienestar integral</span>
+                    <span class="etiqueta etiqueta-estado"
+                      >Valor a consultar</span
+                    >
+                  </div>
+                  <h3>Terapia holística</h3>
+                  <p class="frase-inspiradora">
+                    Un espacio para tu bienestar integral.
+                  </p>
+                  <span class="hint-voltear">Descubre qué incluye ⟳</span>
+                </div>
+
+                <!-- CARA POSTERIOR -->
+                <div class="flip-card-back servicio-back">
+                  <h4>¿Qué incluye?</h4>
+                  <p class="info-curso">
+                    Acompañamiento orientado al bienestar personal, el
+                    autoconocimiento y la conexión con tus emociones.
+                  </p>
+                  <ul class="curso-detalles servicio-lista">
+                    <li>Entrevista inicial</li>
+                    <li>Definición de línea terapéutica</li>
+                    <li>Actividades de yoga y baile según corresponda</li>
+                    <li>
+                      Orientación para acudir a un especialista cuando se
+                      requiera
+                    </li>
+                    <li class="servicio-precio">
+                      <span>Valor</span>
+                      <strong>A consultar</strong>
+                    </li>
+                  </ul>
+                  <div class="acciones-card">
+                    <a
+                      class="btn-card btn-whatsapp"
+                      href="https://wa.me/573058223920?text=Hola,%20quiero%20informaci%C3%B3n%20sobre%20la%20terapia%20hol%C3%ADstica"
+                      target="_blank"
+                      rel="noopener"
+                    >
+                      Consultar servicio
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <!-- ==================================================
+                 SERVICIO 2: TERAPIA INDIVIDUAL EN ADICCIONES
+                 ================================================== -->
+            <article class="flip-card servicio-flip-card" tabindex="0">
+              <div class="flip-card-inner">
+                <!-- CARA FRONTAL -->
+                <div class="flip-card-front servicio-front">
+                  <div
+                    class="servicio-imagen"
+                    style="--img: url(&quot;/IMG/terapia individual.jpeg&quot;)"
+                    role="img"
+                    aria-label="Acompañamiento individual"
+                  ></div>
+                  <div class="curso-etiquetas">
+                    <span class="etiqueta">Individual</span>
+                    <span class="etiqueta etiqueta-estado">USD 9</span>
+                  </div>
+                  <h3>Terapia individual en adicciones</h3>
+                  <p class="frase-inspiradora">
+                    Un paso hacia una nueva etapa.
+                  </p>
+                  <span class="hint-voltear">Descubre qué incluye ⟳</span>
+                </div>
+
+                <!-- CARA POSTERIOR -->
+                <div class="flip-card-back servicio-back">
+                  <h4>¿Qué incluye?</h4>
+                  <p class="info-curso">
+                    Espacio individual para conversar sobre la situación,
+                    conocer sus posibles causas y consecuencias, y revisar
+                    alternativas de atención.
+                  </p>
+                  <ul class="curso-detalles servicio-lista">
+                    <li>Entrevista inicial</li>
+                    <li>Causas y consecuencias de las adicciones</li>
+                    <li>Orientación sobre opciones de tratamiento</li>
+                    <li class="servicio-precio">
+                      <span>Consulta</span>
+                      <strong>USD 9</strong>
+                    </li>
+                  </ul>
+                  <div class="acciones-card">
+                    <a
+                      class="btn-card btn-whatsapp"
+                      href="https://wa.me/573058223920?text=Hola,%20quiero%20informaci%C3%B3n%20sobre%20la%20terapia%20individual%20en%20adicciones"
+                      target="_blank"
+                      rel="noopener"
+                    >
+                      Solicitar información
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <!-- ==================================================
+                 SERVICIO 3: COACHING PARA FAMILIAS CON ADICCIONES
+                 ================================================== -->
+            <article class="flip-card servicio-flip-card" tabindex="0">
+              <div class="flip-card-inner">
+                <!-- CARA FRONTAL -->
+                <div class="flip-card-front servicio-front">
+                  <div
+                    class="servicio-imagen"
+                    style="
+                      --img: url(&quot;/IMG/Coaching para familias.jpeg&quot;);
+                    "
+                    role="img"
+                    aria-label="Acompañamiento familiar"
+                  ></div>
+                  <div class="curso-etiquetas">
+                    <span class="etiqueta">Familias</span>
+                    <span class="etiqueta etiqueta-estado">USD 19.99</span>
+                  </div>
+                  <h3>Coaching para familias con adicciones</h3>
+                  <p class="frase-inspiradora">
+                    Acompañar también es aprender.
+                  </p>
+                  <span class="hint-voltear">Descubre qué incluye ⟳</span>
+                </div>
+
+                <!-- CARA POSTERIOR -->
+                <div class="flip-card-back servicio-back">
+                  <h4>¿Qué incluye?</h4>
+                  <p class="info-curso">
+                    Orientación para familiares que buscan comprender mejor la
+                    situación y conocer formas de acompañar a su ser querido.
+                  </p>
+                  <ul class="curso-detalles servicio-lista">
+                    <li>Entrevista inicial</li>
+                    <li>Información general sobre las adicciones</li>
+                    <li>Sugerencias de acompañamiento familiar</li>
+                    <li class="servicio-precio">
+                      <span>Consulta</span>
+                      <strong>USD 19.99</strong>
+                    </li>
+                  </ul>
+                  <div class="acciones-card">
+                    <a
+                      class="btn-card btn-whatsapp"
+                      href="https://wa.me/573058223920?text=Hola,%20quiero%20orientaci%C3%B3n%20para%20mi%20familia"
+                      target="_blank"
+                      rel="noopener"
+                    >
+                      Quiero orientación
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <!-- ==================================================
+                 SERVICIO 4: CONSTELACIONES FAMILIARES
+                 ================================================== -->
+            <article class="flip-card servicio-flip-card" tabindex="0">
+              <div class="flip-card-inner">
+                <!-- CARA FRONTAL -->
+                <div class="flip-card-front servicio-front">
+                  <div
+                    class="servicio-imagen"
+                    style="
+                      --img: url(&quot;/IMG/constelaciones familiares.jpeg&quot;);
+                    "
+                    role="img"
+                    aria-label="Constelaciones familiares"
+                  ></div>
+                  <div class="curso-etiquetas">
+                    <span class="etiqueta">Sistema familiar</span>
+                    <span class="etiqueta etiqueta-estado"
+                      >Valor a consultar</span
+                    >
+                  </div>
+                  <h3>Constelaciones familiares</h3>
+                  <p class="frase-inspiradora">
+                    Explora tus vínculos familiares.
+                  </p>
+                  <span class="hint-voltear">Descubre qué incluye ⟳</span>
+                </div>
+
+                <!-- CARA POSTERIOR -->
+                <div class="flip-card-back servicio-back">
+                  <h4>¿Qué incluye?</h4>
+                  <p class="info-curso">
+                    Espacio de exploración y reflexión sobre las relaciones y
+                    dinámicas dentro del sistema familiar.
+                  </p>
+                  <ul class="curso-detalles servicio-lista">
+                    <li>Información sobre la metodología</li>
+                    <li>Orientación sobre la modalidad disponible</li>
+                    <li class="servicio-precio">
+                      <span>Valor</span>
+                      <strong>A consultar</strong>
+                    </li>
+                  </ul>
+                  <div class="acciones-card">
+                    <a
+                      class="btn-card btn-whatsapp"
+                      href="https://wa.me/573058223920?text=Hola,%20quiero%20conocer%20el%20servicio%20de%20constelaciones%20familiares"
+                      target="_blank"
+                      rel="noopener"
+                    >
+                      Conocer más
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <!-- ==================================================
+                 SERVICIO 5: BIONEUROEMOCIÓN
+                 ================================================== -->
+            <article class="flip-card servicio-flip-card" tabindex="0">
+              <div class="flip-card-inner">
+                <!-- CARA FRONTAL -->
+                <div class="flip-card-front servicio-front">
+                  <div
+                    class="servicio-imagen"
+                    style="--img: url(&quot;/IMG/bioneuroemoción.jpeg&quot;)"
+                    role="img"
+                    aria-label="Bioneuroemoción"
+                  ></div>
+                  <div class="curso-etiquetas">
+                    <span class="etiqueta">Reflexión personal</span>
+                    <span class="etiqueta etiqueta-estado"
+                      >Valor a consultar</span
+                    >
+                  </div>
+                  <h3>Bioneuroemoción</h3>
+                  <p class="frase-inspiradora">
+                    Un espacio de reflexión personal.
+                  </p>
+                  <span class="hint-voltear">Descubre qué incluye ⟳</span>
+                </div>
+
+                <!-- CARA POSTERIOR -->
+                <div class="flip-card-back servicio-back">
+                  <h4>¿Qué incluye?</h4>
+                  <p class="info-curso">
+                    Espacio de acompañamiento para explorar experiencias
+                    personales y la relación que cada persona establece con
+                    ellas.
+                  </p>
+                  <ul class="curso-detalles servicio-lista">
+                    <li>Información sobre el enfoque</li>
+                    <li>Consulta de modalidad y disponibilidad</li>
+                    <li class="servicio-precio">
+                      <span>Valor</span>
+                      <strong>A consultar</strong>
+                    </li>
+                  </ul>
+                  <div class="acciones-card">
+                    <a
+                      class="btn-card btn-whatsapp"
+                      href="https://wa.me/573058223920?text=Hola,%20quiero%20informaci%C3%B3n%20sobre%20Bioneuroemoci%C3%B3n"
+                      target="_blank"
+                      rel="noopener"
+                    >
+                      Consultar servicio
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <!-- Aviso breve debajo de las tarjetas -->
+          <p class="servicios-aviso">
+            Estos espacios son de orientación y acompañamiento; no sustituyen la
+            atención médica o psicológica.
           </p>
-        </div>
-
-        <!-- ==================================================
-             CONTENEDOR DE TARJETAS DE SERVICIOS
-             ================================================== -->
-
-        <!-- Organiza las tarjetas de servicios en una cuadrícula -->
-        <div class="servicios-grid">
-          <!-- ==================================================
-               SERVICIO 1: TERAPIA HOLÍSTICA
-               ================================================== -->
-
-          <!-- Tarjeta que presenta el servicio de terapia holística -->
-          <article class="servicio-card">
-            <!-- Imagen de presentación del servicio.
-                 La variable CSS --img permite establecer la imagen
-                 que utilizarán los estilos de la tarjeta -->
-            <div
-              class="servicio-imagen"
-              style="
-                --img: url(&quot;/IMG/Gemini_Generated_Image_d22ajnd22ajnd22a.jpg&quot;);
-              "
-              role="img"
-              aria-label="Terapia holística"
-            ></div>
-
-            <!-- Contenedor que agrupa el contenido textual del servicio -->
-            <div class="servicio-cuerpo">
-              <!-- Icono decorativo del servicio -->
-              <span class="servicio-icono">✧</span>
-
-              <!-- Nombre del servicio -->
-              <h2>Terapia holística</h2>
-
-              <!-- Frase corta que complementa el título -->
-              <p class="servicio-subtitulo">
-                Un espacio para tu bienestar integral.
-              </p>
-
-              <!-- Descripción general del acompañamiento -->
-              <p class="servicio-descripcion">
-                Acompañamiento orientado al bienestar personal, el
-                autoconocimiento y la conexión con tus emociones.
-              </p>
-
-              <!-- Lista de actividades y características del servicio -->
-              <ul class="servicio-lista">
-                <!-- Primera característica -->
-                <li>Entrevista inicial</li>
-
-                <!-- Segunda característica -->
-                <li>Definición de línea terapéutica</li>
-
-                <!-- Tercera característica -->
-                <li>Actividades de yoga y baile según corresponda</li>
-
-                <!-- Cuarta característica -->
-                <li>
-                  Orientación para acudir a un especialista cuando se requiera
-                </li>
-              </ul>
-
-              <!-- Enlace que permite consultar información del servicio
-                   directamente por WhatsApp -->
-              <a
-                class="servicio-boton"
-                href="https://wa.me/573058223920?text=Hola,%20quiero%20informaci%C3%B3n%20sobre%20la%20terapia%20hol%C3%ADstica"
-                target="_blank"
-                rel="noopener"
-              >
-                Consultar servicio →
-              </a>
-            </div>
-          </article>
-
-          <!-- ==================================================
-               SERVICIO 2: TERAPIA INDIVIDUAL EN ADICCIONES
-               ================================================== -->
-
-          <!-- Tarjeta que presenta el servicio de atención individual -->
-          <article class="servicio-card">
-            <!-- Imagen representativa del servicio -->
-            <div
-              class="servicio-imagen"
-              style="--img: url(&quot;/IMG/servicios/adicciones.jpg&quot;)"
-              role="img"
-              aria-label="Acompañamiento individual"
-            ></div>
-
-            <!-- Contenedor del contenido del servicio -->
-            <div class="servicio-cuerpo">
-              <!-- Icono decorativo -->
-              <span class="servicio-icono">♡</span>
-
-              <!-- Nombre del servicio -->
-              <h2>Terapia individual en adicciones</h2>
-
-              <!-- Frase introductoria -->
-              <p class="servicio-subtitulo">Un paso hacia una nueva etapa.</p>
-
-              <!-- Descripción del acompañamiento individual -->
-              <p class="servicio-descripcion">
-                Espacio individual para conversar sobre la situación, conocer
-                sus posibles causas y consecuencias, y revisar alternativas de
-                atención.
-              </p>
-
-              <!-- Lista de características del servicio -->
-              <ul class="servicio-lista">
-                <!-- Entrevista inicial con el usuario -->
-                <li>Entrevista inicial</li>
-
-                <!-- Información sobre las adicciones -->
-                <li>Causas y consecuencias de las adicciones</li>
-
-                <!-- Orientación sobre alternativas de atención -->
-                <li>Orientación sobre opciones de tratamiento</li>
-
-                <!-- Valor de la consulta -->
-                <li>Consulta: <strong>9 USD</strong></li>
-              </ul>
-
-              <!-- Enlace para solicitar información mediante WhatsApp -->
-              <a
-                class="servicio-boton"
-                href="https://wa.me/573058223920?text=Hola,%20quiero%20informaci%C3%B3n%20sobre%20la%20terapia%20individual%20en%20adicciones"
-                target="_blank"
-                rel="noopener"
-              >
-                Solicitar información →
-              </a>
-            </div>
-          </article>
-
-          <!-- ==================================================
-               SERVICIO 3: COACHING PARA FAMILIAS CON ADICCIONES
-               ================================================== -->
-
-          <!-- Tarjeta que presenta el servicio de orientación familiar -->
-          <article class="servicio-card">
-            <!-- Imagen representativa del acompañamiento familiar -->
-            <div
-              class="servicio-imagen"
-              style="--img: url(&quot;/IMG/servicios/familias.jpg&quot;)"
-              role="img"
-              aria-label="Acompañamiento familiar"
-            ></div>
-
-            <!-- Contenedor de la información del servicio -->
-            <div class="servicio-cuerpo">
-              <!-- Icono decorativo que representa el entorno familiar -->
-              <span class="servicio-icono">⌂</span>
-
-              <!-- Nombre del servicio -->
-              <h2>Coaching para familias con adicciones</h2>
-
-              <!-- Frase introductoria del acompañamiento -->
-              <p class="servicio-subtitulo">Acompañar también es aprender.</p>
-
-              <!-- Descripción general del servicio -->
-              <p class="servicio-descripcion">
-                Orientación para familiares que buscan comprender mejor la
-                situación y conocer formas de acompañar a su ser querido.
-              </p>
-
-              <!-- Lista de características del acompañamiento -->
-              <ul class="servicio-lista">
-                <!-- Entrevista inicial -->
-                <li>Entrevista inicial</li>
-
-                <!-- Información general sobre las adicciones -->
-                <li>Información general sobre las adicciones</li>
-
-                <!-- Recomendaciones de acompañamiento familiar -->
-                <li>Sugerencias de acompañamiento familiar</li>
-
-                <!-- Valor de la consulta -->
-                <li>Consulta: <strong>19.99 USD</strong></li>
-              </ul>
-
-              <!-- Enlace para solicitar orientación por WhatsApp -->
-              <a
-                class="servicio-boton"
-                href="https://wa.me/573058223920?text=Hola,%20quiero%20orientaci%C3%B3n%20para%20mi%20familia"
-                target="_blank"
-                rel="noopener"
-              >
-                Quiero orientación →
-              </a>
-            </div>
-          </article>
-
-          <!-- ==================================================
-               SERVICIO 4: CONSTELACIONES FAMILIARES
-               ================================================== -->
-
-          <!-- Tarjeta que presenta el servicio de constelaciones familiares -->
-          <article class="servicio-card">
-            <!-- Imagen representativa de las constelaciones familiares -->
-            <div
-              class="servicio-imagen"
-              style="--img: url(&quot;/IMG/servicios/constelaciones.jpg&quot;)"
-              role="img"
-              aria-label="Constelaciones familiares"
-            ></div>
-
-            <!-- Contenedor del contenido textual -->
-            <div class="servicio-cuerpo">
-              <!-- Icono decorativo del servicio -->
-              <span class="servicio-icono">◎</span>
-
-              <!-- Nombre del servicio -->
-              <h2>Constelaciones familiares</h2>
-
-              <!-- Frase introductoria -->
-              <p class="servicio-subtitulo">Explora tus vínculos familiares.</p>
-
-              <!-- Descripción general del servicio -->
-              <p class="servicio-descripcion">
-                Espacio de exploración y reflexión sobre las relaciones y
-                dinámicas dentro del sistema familiar.
-              </p>
-
-              <!-- Lista de características del servicio -->
-              <ul class="servicio-lista">
-                <!-- Información sobre la metodología utilizada -->
-                <li>Información sobre la metodología</li>
-
-                <!-- Orientación sobre las modalidades disponibles -->
-                <li>Orientación sobre la modalidad disponible</li>
-              </ul>
-
-              <!-- Enlace para conocer más información por WhatsApp -->
-              <a
-                class="servicio-boton"
-                href="https://wa.me/573058223920?text=Hola,%20quiero%20conocer%20el%20servicio%20de%20constelaciones%20familiares"
-                target="_blank"
-                rel="noopener"
-              >
-                Conocer más →
-              </a>
-            </div>
-          </article>
-
-          <!-- ==================================================
-               SERVICIO 5: BIONEUROEMOCIÓN
-               ================================================== -->
-
-          <!-- Tarjeta que presenta el servicio de bioneuroemoción -->
-          <article class="servicio-card">
-            <!-- Imagen representativa del servicio -->
-            <div
-              class="servicio-imagen"
-              style="--img: url(&quot;/IMG/servicios/bioneuroemocion.jpg&quot;)"
-              role="img"
-              aria-label="Bioneuroemoción"
-            ></div>
-
-            <!-- Contenedor de la información del servicio -->
-            <div class="servicio-cuerpo">
-              <!-- Icono decorativo del servicio -->
-              <span class="servicio-icono">✺</span>
-
-              <!-- Nombre del servicio -->
-              <h2>Bioneuroemoción</h2>
-
-              <!-- Frase introductoria -->
-              <p class="servicio-subtitulo">
-                Un espacio de reflexión personal.
-              </p>
-
-              <!-- Descripción del acompañamiento -->
-              <p class="servicio-descripcion">
-                Espacio de acompañamiento para explorar experiencias personales
-                y la relación que cada persona establece con ellas.
-              </p>
-
-              <!-- Lista de características del servicio -->
-              <ul class="servicio-lista">
-                <!-- Información sobre el enfoque de trabajo -->
-                <li>Información sobre el enfoque</li>
-
-                <!-- Consulta de modalidad y disponibilidad -->
-                <li>Consulta la modalidad y disponibilidad</li>
-              </ul>
-
-              <!-- Enlace para consultar información mediante WhatsApp -->
-              <a
-                class="servicio-boton"
-                href="https://wa.me/573058223920?text=Hola,%20quiero%20informaci%C3%B3n%20sobre%20Bioneuroemoci%C3%B3n"
-                target="_blank"
-                rel="noopener"
-              >
-                Consultar servicio →
-              </a>
-            </div>
-          </article>
         </div>
       </section>
 
