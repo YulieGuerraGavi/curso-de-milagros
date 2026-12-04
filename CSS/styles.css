@@ -198,8 +198,8 @@ body {
   max-width: 780px;
   margin: 0 auto;
   padding: 0.75rem 0;
-  border-top: 1px solid #d4af37;
-  border-bottom: 1px solid #d4af37;
+  border-top: 1px solid #e528bf;
+  border-bottom: 1px solid #e528bf;
   backdrop-filter: blur(8px);
 }
 
@@ -251,16 +251,29 @@ body {
   background: radial-gradient(circle at center, #f1eaf7 0%, #dec9e8 80%);
 }
 
-/* Sección introductoria del inicio: menos espacio vacío antes del carrusel */
+/* Sección introductoria del inicio: un poco más de espacio arriba y abajo */
 .seccion-intro {
-  padding-bottom: 4rem;
+  padding-top: 5rem;
+  padding-bottom: 5rem;
 }
 
 .seccion-intro .tarjetas-header {
+  max-width: 780px;
   margin-bottom: 0;
 }
 
-/* Título y texto de introducción de la sección */
+/* Título un poco más grande solo en esta sección */
+.seccion-intro .tarjetas-header h2 {
+  font-size: 2.5rem;
+}
+
+/* Texto un poco más grande solo en esta sección */
+.seccion-intro .tarjetas-header p {
+  font-size: 1.1rem;
+  line-height: 1.7;
+}
+
+/* Título y texto de introducción de la sección (sin cambios) */
 .tarjetas-header {
   text-align: center;
   max-width: 700px;
@@ -347,7 +360,7 @@ body {
    (para quitar la línea dorada, borra la línea border-top) */
 .flip-card-front {
   background-color: #ffffff;
-  border-top: 3px solid #d4af37;
+  border-top: 3px solid #e528bf;
   box-shadow: 0 6px 20px rgba(122, 73, 136, 0.15);
 }
 
@@ -670,8 +683,8 @@ body {
 
 /* Marco blanco que rodea el video */
 .video-card {
-  background: #ffffff;
-  border: 1px solid #d4b2d8;
+  background: linear-gradient(145deg, #f4e9f8 0%, #d4b2d8 100%);
+  border: 1px solid #a370a8;
   border-radius: 16px;
   padding: 1rem;
   box-shadow: 0 16px 36px rgba(122, 73, 136, 0.18);
@@ -865,9 +878,9 @@ body {
 
 /* Etiqueta dorada: precio o convocatoria abierta */
 .etiqueta-estado {
-  background-color: rgba(212, 175, 55, 0.18);
-  border-color: #d4af37;
-  color: #765b09;
+  background-color: rgba(163, 112, 168, 0.15);
+  border-color: #a370a8;
+  color: #7a4988;
 }
 
 /* Etiqueta plateada: curso que aún no abre */
@@ -1286,7 +1299,7 @@ body {
 /* Franja con la frase y una línea dorada a cada lado */
 .servicios-cita {
   background: linear-gradient(110deg, #f3e5f7 0%, #f9e8f2 50%, #e3f5ef 100%);
-  border-top: 2px solid #d4af37;
+  border-top: 2px solid #a370a8;
   padding: 2.5rem 1.5rem;
   text-align: center;
 }
@@ -1308,7 +1321,7 @@ body {
   content: "";
   flex: 0 1 180px;
   height: 1px;
-  background-color: #d4af37;
+  background-color: #a370a8;
 }
 
 /* ---------- Celular y tablet ---------- */
@@ -1338,3 +1351,4 @@ body {
     height: 430px;
   }
 }
+

@@ -1,0 +1,598 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <!-- ===================================================
+         CONFIGURACIÓN GENERAL DE LA PÁGINA
+    ==================================================== -->
+
+    <meta charset="UTF-8" />
+
+    <!-- Permite adaptar la página a celulares y tablets -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- Descripción de la página para buscadores -->
+    <meta
+      name="description"
+      content="Conoce la historia, trayectoria profesional, experiencias y propósito de Maritza Gómez."
+    />
+
+    <title>Biografía | Maritza Gómez</title>
+
+    <!-- Icono original de la página -->
+    <link
+      rel="icon"
+      href="/IMG/Emblema_dorado_del_corazón_del_mundo-removebg-preview.png"
+    />
+
+    <!--
+        Hoja de estilos original del proyecto.
+        No se agregan archivos CSS adicionales.
+        Todas las clases utilizadas ya existen en styles.css.
+    -->
+    <link rel="stylesheet" href="/CSS/styles.css" />
+  </head>
+
+  <body>
+    <!-- ===================================================
+         01. MENÚ DE NAVEGACIÓN
+         Conserva el diseño original del encabezado.
+    ==================================================== -->
+
+    <header class="header-principal">
+      <nav class="navbar" aria-label="Menú principal">
+        <!-- Logo original del sitio -->
+        <div class="logo">
+          <a href="inicio.html">
+            <img
+              src="/IMG/Emblema_dorado_del_corazón_del_mundo-removebg-preview.png"
+              alt="Un Curso de Milagros"
+            />
+          </a>
+        </div>
+
+        <!-- Enlaces de navegación -->
+        <ul class="nav-menu">
+          <li>
+            <a href="inicio.html">Inicio</a>
+          </li>
+
+          <li>
+            <a href="servicios.html">Servicios</a>
+          </li>
+        </ul>
+      </nav>
+    </header>
+
+    <!-- ===================================================
+         CONTENIDO PRINCIPAL DE LA BIOGRAFÍA
+    ==================================================== -->
+
+    <main>
+      <!-- ===================================================
+             02. PORTADA PRINCIPAL
+
+             Se reutilizan las clases de la portada de inicio.
+             hero-cursos permite reducir su altura.
+        ==================================================== -->
+
+      <section class="seccion-hero hero-cursos">
+        <div class="contenedor-hero">
+          <!-- Etiqueta introductoria -->
+          <span class="subtitulo-seccion"> Conoce mi historia </span>
+
+          <!-- Nombre y título principal -->
+          <h1 class="hero-titulo">
+            Maritza Gómez
+            <br />
+            <span> Una vida de aprendizaje y transformación </span>
+          </h1>
+
+          <!-- Presentación general -->
+          <p class="hero-descripcion">
+            Mi historia reúne experiencias personales, formación profesional y
+            una búsqueda constante de crecimiento interior. Cada etapa de mi
+            vida me ha permitido aprender, comprender y reconocer la importancia
+            de los procesos que vivimos.
+          </p>
+
+          <br /><br />
+
+          <!--
+                    Información destacada.
+                    Se reutiliza la barra de datos del inicio.
+                -->
+          <div class="barra-datos">
+            <div class="dato-col">
+              <span class="dato-valor">Ingeniería</span>
+              <span class="dato-etiqueta"> Formación profesional </span>
+            </div>
+
+            <div class="divisor" aria-hidden="true"></div>
+
+            <div class="dato-col">
+              <span class="dato-valor">6 años</span>
+              <span class="dato-etiqueta"> Experiencia en Australia </span>
+            </div>
+
+            <div class="divisor" aria-hidden="true"></div>
+
+            <div class="dato-col">
+              <span class="dato-valor">Fitness</span>
+              <span class="dato-etiqueta"> Entrenamiento personal </span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===================================================
+             03. PRESENTACIÓN PERSONAL
+
+             Información redactada a partir del testimonio
+             de Maritza en el video biográfico.
+        ==================================================== -->
+
+      <section class="seccion-tarjetas seccion-intro" id="mi-historia">
+        <div class="contenedor">
+          <div class="tarjetas-header">
+            <span class="subtitulo-seccion"> Mis orígenes </span>
+
+            <h2>¿Quién soy?</h2>
+
+            <p>
+              Soy Maritza Gómez, nacida en Florida, Valle del Cauca, Colombia,
+              lugar donde viví hasta los diez años. Posteriormente me trasladé a
+              Cúcuta, ciudad en la que continué mi formación académica y comencé
+              a construir mi trayectoria profesional.
+            </p>
+
+            <br />
+
+            <p>
+              Estudié Ingeniería Industrial y desde muy joven tuve la
+              oportunidad de acercarme al mundo empresarial y a los procesos
+              relacionados con la alta gerencia. Mi interés por el conocimiento
+              también me llevó a continuar mi formación en el área ambiental.
+            </p>
+
+            <br />
+
+            <p>
+              Durante mi infancia conocí personas que marcaron profundamente mi
+              vida. Entre ellas, una mujer que, aunque era mi vecina, llegó a
+              ocupar un lugar maternal muy importante en mi historia. Su
+              recuerdo forma parte de las experiencias que me acompañan hasta el
+              día de hoy.
+            </p>
+
+            <br />
+
+            <p>
+              Mi recorrido ha estado acompañado de aprendizajes, desafíos y
+              oportunidades que me han permitido reconocer que la vida no es
+              únicamente una sucesión de acontecimientos, sino también un
+              proceso constante de crecimiento y transformación.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===================================================
+             04. VIDEO BIOGRÁFICO Y TRAYECTORIA
+
+             Se reutiliza la sección de aprendizaje del inicio.
+
+             Computador:
+             - Video a la izquierda.
+             - Trayectoria a la derecha.
+
+             Celular:
+             - Los elementos se organizan verticalmente
+               gracias al responsive del CSS original.
+        ==================================================== -->
+
+      <section class="seccion-aprendizaje" id="trayectoria">
+        <div class="contenedor-aprendizaje">
+          <!-- ===========================================
+                     COLUMNA IZQUIERDA: VIDEO ORIGINAL
+                ============================================ -->
+
+          <div class="video-card">
+            <!-- Reproductor de video adaptable -->
+            <div class="video-wrapper">
+              <!--
+                            controls: muestra los controles.
+                            preload: carga inicialmente los metadatos.
+                            playsinline: permite reproducir en móviles.
+                            No se utiliza autoplay.
+                            No se utilizan fotografías ni poster.
+                        -->
+              <video
+                controls
+                preload="metadata"
+                playsinline
+                aria-label="Testimonio de Maritza Gómez"
+              >
+                <source src="/VIDEO/Biografia Maritza.mp4" type="video/mp4" />
+
+                Tu navegador no admite la reproducción de este video.
+              </video>
+            </div>
+
+            <!-- Información debajo del reproductor -->
+            <div class="video-pie">
+              <span class="video-badge"> Testimonio personal </span>
+
+              <p class="video-subtitulo">
+                Conoce mi historia en primera persona, mis experiencias, mi
+                formación y los aprendizajes que me motivaron a crear este
+                espacio.
+              </p>
+            </div>
+          </div>
+
+          <!-- ===========================================
+                     COLUMNA DERECHA: TRAYECTORIA PERSONAL
+                ============================================ -->
+
+          <div>
+            <span class="subtitulo-seccion"> Mi trayectoria </span>
+
+            <h2 class="titulo-aprendizaje">Mi camino de vida</h2>
+
+            <!--
+                        Lista numerada con los acontecimientos
+                        más importantes de su historia.
+                    -->
+            <ol class="lista-aprendizaje">
+              <!-- Etapa 1: infancia -->
+              <li class="item-aprendizaje">
+                <span class="numero-circulo">1</span>
+
+                <div class="texto-item">
+                  <h3>Mis raíces y mi infancia</h3>
+
+                  <p>
+                    Nací en Florida, Valle del Cauca, donde viví mis primeros
+                    diez años. Después me trasladé a Cúcuta, iniciando una nueva
+                    etapa de mi vida.
+                  </p>
+                </div>
+              </li>
+
+              <!-- Etapa 2: formación académica -->
+              <li class="item-aprendizaje">
+                <span class="numero-circulo">2</span>
+
+                <div class="texto-item">
+                  <h3>Mi formación profesional</h3>
+
+                  <p>
+                    Estudié Ingeniería Industrial y amplié mis conocimientos en
+                    el área ambiental, adquiriendo experiencia relacionada con
+                    la gestión y los procesos empresariales.
+                  </p>
+                </div>
+              </li>
+
+              <!-- Etapa 3: experiencia internacional -->
+              <li class="item-aprendizaje">
+                <span class="numero-circulo">3</span>
+
+                <div class="texto-item">
+                  <h3>Una experiencia internacional</h3>
+
+                  <p>
+                    Viví durante seis años en Australia, donde estudié inglés,
+                    homologué mi formación profesional y tuve la oportunidad de
+                    conocer nuevas perspectivas de vida.
+                  </p>
+                </div>
+              </li>
+
+              <!-- Etapa 4: actividad física -->
+              <li class="item-aprendizaje">
+                <span class="numero-circulo">4</span>
+
+                <div class="texto-item">
+                  <h3>El bienestar y el movimiento</h3>
+
+                  <p>
+                    También me formé como entrenadora personal, incorporando el
+                    cuidado del cuerpo y la actividad física a mi recorrido de
+                    aprendizaje.
+                  </p>
+                </div>
+              </li>
+
+              <!-- Etapa 5: transformación -->
+              <li class="item-aprendizaje">
+                <span class="numero-circulo">5</span>
+
+                <div class="texto-item">
+                  <h3>Un proceso de transformación</h3>
+
+                  <p>
+                    Las dificultades personales y emocionales que enfrenté me
+                    llevaron a iniciar un proceso de recuperación, reflexión y
+                    crecimiento personal.
+                  </p>
+                </div>
+              </li>
+            </ol>
+          </div>
+        </div>
+
+        <!-- Aviso sobre el carácter personal del testimonio -->
+        <p class="servicios-aviso">
+          Este video comparte experiencias y creencias personales desde una
+          perspectiva espiritual. Su contenido no sustituye la atención médica,
+          psicológica o psiquiátrica profesional.
+        </p>
+      </section>
+
+      <!-- ===================================================
+             05. HISTORIA DE TRANSFORMACIÓN PERSONAL
+
+             Se reutilizan los estilos de las secciones
+             introductorias del inicio.
+        ==================================================== -->
+
+      <section class="seccion-tarjetas seccion-intro">
+        <div class="contenedor">
+          <div class="tarjetas-header">
+            <span class="subtitulo-seccion"> Aprendizajes y experiencias </span>
+
+            <h2>Mi proceso de transformación</h2>
+
+            <p>
+              Mi historia no se limita a mi formación académica ni a mis
+              experiencias profesionales. También he atravesado momentos
+              difíciles, situaciones emocionales complejas y experiencias
+              relacionadas con las adicciones y la recuperación.
+            </p>
+
+            <br />
+
+            <p>
+              Durante ese recorrido comprendí que los procesos personales no
+              siempre son lineales. Existen momentos de avance, dificultades,
+              recaídas y oportunidades para comenzar nuevamente.
+            </p>
+
+            <br />
+
+            <p>
+              Mi formación como ingeniera industrial me permitió reconocer la
+              importancia de comprender los procesos. Esta manera de observar
+              las experiencias también se convirtió en una herramienta para
+              reflexionar sobre mi propia vida.
+            </p>
+
+            <br />
+
+            <p>
+              Las personas y los profesionales que estuvieron presentes durante
+              mi camino forman parte de mi historia. Sus aportes, junto con mis
+              experiencias personales, me motivaron a compartir lo aprendido con
+              quienes puedan encontrar valor en mi testimonio.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===================================================
+             06. REFLEXIÓN DESTACADA
+
+             Utiliza la franja de citas de servicios.
+             Es una síntesis del testimonio, no una cita literal.
+        ==================================================== -->
+
+      <section class="servicios-cita">
+        <p>
+          Cada experiencia forma parte de un proceso de aprendizaje y
+          transformación.
+        </p>
+      </section>
+
+      <!-- ===================================================
+             07. PROPÓSITO Y PROYECTO ACTUAL
+
+             Presenta la motivación de Maritza para compartir
+             sus experiencias y Un Curso de Milagros.
+        ==================================================== -->
+
+      <section class="seccion-tarjetas seccion-intro" id="mi-proposito">
+        <div class="contenedor">
+          <div class="tarjetas-header">
+            <span class="subtitulo-seccion"> Un nuevo camino </span>
+
+            <h2>Mi propósito</h2>
+
+            <p>
+              Durante mucho tiempo compartí mis conocimientos y reflexiones con
+              un pequeño grupo de familiares y amigos. Hoy deseo llevar ese
+              espacio un poco más allá y compartirlo con otras personas que
+              puedan encontrar en él una palabra de aliento.
+            </p>
+
+            <br />
+
+            <p>
+              Un Curso de Milagros es una parte fundamental de este proyecto. Mi
+              intención es compartir sus enseñanzas, reflexiones y ejercicios
+              desde mi experiencia personal y mi manera de comprender la
+              espiritualidad.
+            </p>
+
+            <br />
+
+            <p>
+              A través de contenidos audiovisuales, reflexiones y los 365
+              ejercicios de Un Curso de Milagros, deseo construir un espacio de
+              aprendizaje que permita explorar estas enseñanzas de manera
+              progresiva, dedicando un momento de reflexión a cada día.
+            </p>
+
+            <br />
+
+            <p>
+              Este proyecto también representa una oportunidad para expresar mi
+              voz, reflexionar sobre las experiencias familiares y compartir
+              aprendizajes que durante mucho tiempo permanecieron dentro de mi
+              entorno más cercano.
+            </p>
+
+            <br />
+
+            <p>
+              Cada persona tiene su propia historia y su propio recorrido. Mi
+              intención es compartir aquello que he aprendido, respetando las
+              experiencias y creencias individuales de quienes se acerquen a
+              este espacio.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===================================================
+             08. EJES PRINCIPALES DEL PROYECTO
+
+             Se reutilizan la cuadrícula y las tarjetas
+             interactivas que existen en la página de inicio.
+
+             No se utilizan imágenes adicionales.
+        ==================================================== -->
+
+      <section class="seccion-tarjetas">
+        <div class="contenedor">
+          <div class="tarjetas-header">
+            <span class="subtitulo-seccion"> Crecimiento y aprendizaje </span>
+
+            <h2>Lo que deseo compartir contigo</h2>
+
+            <p>
+              Un espacio que reúne mis experiencias, intereses y reflexiones
+              personales.
+            </p>
+          </div>
+
+          <div class="grid-flip-cards">
+            <!-- TARJETA 1: ESPIRITUALIDAD -->
+
+            <article class="flip-card" tabindex="0">
+              <div class="flip-card-inner">
+                <!-- Cara frontal -->
+                <div class="flip-card-front">
+                  <span class="card-icon" aria-hidden="true"> ✨ </span>
+
+                  <h3>Espiritualidad</h3>
+
+                  <p class="frase-inspiradora">
+                    Un espacio para reflexionar sobre nuestra manera de
+                    comprender la vida.
+                  </p>
+
+                  <span class="hint-voltear"> Descubre más </span>
+                </div>
+
+                <!-- Cara posterior -->
+                <div class="flip-card-back">
+                  <h4>Un Curso de Milagros</h4>
+
+                  <p class="info-curso">
+                    Compartir enseñanzas, reflexiones y ejercicios desde una
+                    perspectiva espiritual y personal.
+                  </p>
+
+                  <span class="etiqueta"> Reflexión diaria </span>
+                </div>
+              </div>
+            </article>
+
+            <!-- TARJETA 2: AUTOCONOCIMIENTO -->
+
+            <article class="flip-card" tabindex="0">
+              <div class="flip-card-inner">
+                <!-- Cara frontal -->
+                <div class="flip-card-front">
+                  <span class="card-icon" aria-hidden="true"> 🌿 </span>
+
+                  <h3>Autoconocimiento</h3>
+
+                  <p class="frase-inspiradora">
+                    Reconocer nuestras experiencias y comprender los
+                    aprendizajes que forman parte de nuestra historia.
+                  </p>
+
+                  <span class="hint-voltear"> Descubre más </span>
+                </div>
+
+                <!-- Cara posterior -->
+                <div class="flip-card-back">
+                  <h4>Crecimiento personal</h4>
+
+                  <p class="info-curso">
+                    Reflexionar sobre nuestras experiencias, relaciones
+                    familiares y procesos de transformación personal.
+                  </p>
+
+                  <span class="etiqueta"> Aprendizaje </span>
+                </div>
+              </div>
+            </article>
+
+            <!-- TARJETA 3: BIENESTAR -->
+
+            <article class="flip-card" tabindex="0">
+              <div class="flip-card-inner">
+                <!-- Cara frontal -->
+                <div class="flip-card-front">
+                  <span class="card-icon" aria-hidden="true"> 🤍 </span>
+
+                  <h3>Bienestar integral</h3>
+
+                  <p class="frase-inspiradora">
+                    Valorar el cuidado del cuerpo y los espacios de reflexión
+                    personal.
+                  </p>
+
+                  <span class="hint-voltear"> Descubre más </span>
+                </div>
+
+                <!-- Cara posterior -->
+                <div class="flip-card-back">
+                  <h4>Cuerpo y bienestar</h4>
+
+                  <p class="info-curso">
+                    Compartir aprendizajes relacionados con la actividad física,
+                    el cuidado personal y la importancia de construir hábitos
+                    saludables.
+                  </p>
+
+                  <span class="etiqueta"> Bienestar personal </span>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===================================================
+             09. MENSAJE FINAL
+
+             Se reutiliza la franja oscura de cursos.
+             Mantiene los colores, botones y tipografía original.
+        ==================================================== -->
+    </main>
+
+    <!-- ===================================================
+         10. BOTÓN FLOTANTE DE WHATSAPP
+
+         Copia aquí el bloque original de WhatsApp de inicio.html.
+         Conserva su número, mensaje, enlace e icono SVG.
+
+         No es necesario crear estilos adicionales porque
+         styles.css ya contiene sus animaciones y apariencia.
+    ==================================================== -->
+  </body>
+</html>
